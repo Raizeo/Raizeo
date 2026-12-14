@@ -1,6 +1,6 @@
 <div align="center">
 
-# Vaishnav Bhaskar Jhadhav
+# Vaishnav J
 
 <img src="./assets/hero.svg?v=1" alt="Vaishnav Bhaskar Jhadhav — animated profile hero" width="100%" />
 
