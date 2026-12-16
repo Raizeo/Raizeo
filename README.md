@@ -1,52 +1,38 @@
+also make it more proffesinal remove like childish things like proper u know like it should be like perfect add what u can liek iu kknowwhat tech or like its there but liie proper <div align="center">
+
 # Vaishnav J
 
-Software engineering student focused on full-stack development, backend systems and cloud-native infrastructure. I build things end to end and care about clean architecture, testing and security.
+<img src="./assets/hero.svg?v=1" alt="Vaishnav Bhaskar Jhadhav — animated profile hero" width="100%" />
 
-[![Email](https://img.shields.io/badge/Email-vaishnavbhaskarjadhav123%40gmail.com-0A66C2?style=flat-square&logo=gmail&logoColor=white)](mailto:vaishnavbhaskarjadhav123@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-voyshnave-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/voyshnave/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Raizeo-24292F?style=flat-square&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/Raizeo/)
+</div>
 
-## Featured project
+## About / Life
 
-### MediConnect: campus healthcare management platform
+<img src="./assets/about-life.svg?v=1" alt="Capabilities and interests carousel" width="100%" />
 
-A full-stack platform for appointment booking, live clinic queues and staff/admin operations. Built as a modular monolith with role-based access, background processing and a containerised deployment workflow. Uses fictional data only and is not a diagnostic or emergency service.
+## Stack
 
-- **Frontend:** Next.js, React, TypeScript, Tailwind CSS, shadcn/ui
-- **Backend:** Python, FastAPI, SQLAlchemy, Alembic
-- **Data and jobs:** MySQL, Redis, Celery
-- **Infrastructure:** Docker, Docker Compose, GitHub Actions
+<img src="./assets/stack.svg?v=1" alt="Technology stack on orbital paths" width="100%" />
 
-Status: foundation complete (repository, Compose stack, health checks, migrations, CI). Authentication, appointments, live queue, analytics and audit logging are being built in stages.
+## Identity dashboard
 
-## Technical skills
+<img src="./assets/id-dashboard.svg?v=1" alt="Animated identity dashboard" width="100%" />
 
-| Area | Technologies |
-| --- | --- |
-| Languages | Python, TypeScript, JavaScript, SQL |
-| Frontend | React, Next.js, Tailwind CSS, shadcn/ui |
-| Backend | FastAPI, REST API design, SQLAlchemy, Alembic |
-| Databases | MySQL, Redis |
-| Async processing | Celery, task queues |
-| DevOps | Docker, Docker Compose, GitHub Actions, CI/CD |
-| Practices | Automated testing, role-based access control, code review, Git |
+## Connect
 
-## Engineering focus
+<img src="./assets/connect.svg?v=1" alt="Portrait and contact cards" width="100%" />
 
-- Designing relational schemas, migrations and well-structured REST APIs
-- Authentication, authorisation and privacy-conscious data handling
-- Containerised environments that run identically locally and in CI
-- Problem solving and data structures through regular practice on LeetCode
+### Direct links
 
-## Contact
-
-| | |
-| --- | --- |
+| Platform | Link |
+|---|---|
 | Email | [vaishnavbhaskarjadhav123@gmail.com](mailto:vaishnavbhaskarjadhav123@gmail.com) |
-| LinkedIn | [linkedin.com/in/voyshnave](https://www.linkedin.com/in/voyshnave/) |
-| LeetCode | [leetcode.com/u/Raizeo](https://leetcode.com/u/Raizeo/) |
+| LeetCode | [Raizeo](https://leetcode.com/u/Raizeo/) |
+| LinkedIn | [voyshnave](https://www.linkedin.com/in/voyshnave/) |
 
----
+## Asset / font licenses
 
-<sub>Font and icon licences for any assets kept in this repository are in [`licenses/`](./licenses).</sub>
-
+- Portrait assets in `assets/id.png` and `assets/right_pointing.png` are updated for this profile.
+- Inter Display: SIL Open Font License 1.1 — see [`licenses/INTER-OFL-1.1.txt`](./licenses/INTER-OFL-1.1.txt).
+- Go Mono: Bigelow & Holmes / Google permissive font license — see [`licenses/GO-MONO-BSD-LIKE.txt`](./licenses/GO-MONO-BSD-LIKE.txt).
+- Brand icon source notes: [`licenses/SIMPLE-ICONS.txt`](./licenses/SIMPLE-ICONS.txt) and [`licenses/BRAND-SOURCES.txt`](./licenses/BRAND-SOURCES.txt).
