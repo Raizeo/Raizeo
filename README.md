@@ -1,38 +1,73 @@
-also make it more proffesinal remove like childish things like proper u know like it should be like perfect add what u can liek iu kknowwhat tech or like its there but liie proper <div align="center">
+# Vaishnav Jadhav
 
-# Vaishnav J
+**Software Engineering Student · Full-Stack Development · Backend Systems**
 
-<img src="./assets/hero.svg?v=1" alt="Vaishnav Bhaskar Jhadhav — animated profile hero" width="100%" />
+I focus on building reliable software, with an interest in full-stack engineering, backend architecture and cloud-native infrastructure. I enjoy working across the stack — from designing APIs and data models to building interfaces and containerised environments.
 
-</div>
+[![Email](https://img.shields.io/badge/Email-Contact-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:vaishnavbhaskarjadhav123@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-333333?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/voyshnave/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-333333?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/Raizeo/)
 
-## About / Life
+---
 
-<img src="./assets/about-life.svg?v=1" alt="Capabilities and interests carousel" width="100%" />
+## Featured Project
 
-## Stack
+### MediConnect
+**Campus Healthcare Management Platform**
 
-<img src="./assets/stack.svg?v=1" alt="Technology stack on orbital paths" width="100%" />
+A modular full-stack application designed to streamline campus healthcare operations through appointment management, clinic queue coordination and administrative workflows.
 
-## Identity dashboard
+The project follows a modular monolith architecture, with an emphasis on maintainability, separation of concerns and containerised development.
 
-<img src="./assets/id-dashboard.svg?v=1" alt="Animated identity dashboard" width="100%" />
+**Technology Stack**
 
-## Connect
-
-<img src="./assets/connect.svg?v=1" alt="Portrait and contact cards" width="100%" />
-
-### Direct links
-
-| Platform | Link |
+| Layer | Technologies |
 |---|---|
-| Email | [vaishnavbhaskarjadhav123@gmail.com](mailto:vaishnavbhaskarjadhav123@gmail.com) |
-| LeetCode | [Raizeo](https://leetcode.com/u/Raizeo/) |
-| LinkedIn | [voyshnave](https://www.linkedin.com/in/voyshnave/) |
+| Frontend | Next.js, React, TypeScript, Tailwind CSS, shadcn/ui |
+| Backend | Python, FastAPI, SQLAlchemy, Alembic |
+| Database & Caching | MySQL, Redis |
+| Background Processing | Celery |
+| Infrastructure | Docker, Docker Compose |
+| CI/CD | GitHub Actions |
 
-## Asset / font licenses
+**Development Progress**
 
-- Portrait assets in `assets/id.png` and `assets/right_pointing.png` are updated for this profile.
-- Inter Display: SIL Open Font License 1.1 — see [`licenses/INTER-OFL-1.1.txt`](./licenses/INTER-OFL-1.1.txt).
-- Go Mono: Bigelow & Holmes / Google permissive font license — see [`licenses/GO-MONO-BSD-LIKE.txt`](./licenses/GO-MONO-BSD-LIKE.txt).
-- Brand icon source notes: [`licenses/SIMPLE-ICONS.txt`](./licenses/SIMPLE-ICONS.txt) and [`licenses/BRAND-SOURCES.txt`](./licenses/BRAND-SOURCES.txt).
+The foundational infrastructure is in place, including the repository structure, containerised services, health checks, database migrations and CI workflow.
+
+Core application features — authentication, appointments, live queues, analytics and audit logging — are being developed incrementally.
+
+---
+
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Languages | Python, TypeScript, JavaScript, SQL |
+| Frontend | React, Next.js, Tailwind CSS, shadcn/ui |
+| Backend | FastAPI, REST API design, SQLAlchemy, Alembic |
+| Databases | MySQL, Redis |
+| Background Jobs | Celery, Redis |
+| Infrastructure | Docker, Docker Compose |
+| Developer Tools | Git, GitHub, GitHub Actions |
+
+---
+
+## Engineering Interests
+
+- Backend architecture and scalable application design
+- RESTful API development and relational database modelling
+- Authentication, authorisation and application security
+- Containerisation and automated development workflows
+- Data structures, algorithms and problem solving
+
+---
+
+## Contact
+
+- **Email:** [vaishnavbhaskarjadhav123@gmail.com](mailto:vaishnavbhaskarjadhav123@gmail.com)
+- **LinkedIn:** [linkedin.com/in/voyshnave](https://www.linkedin.com/in/voyshnave/)
+- **LeetCode:** [leetcode.com/u/Raizeo](https://leetcode.com/u/Raizeo/)
+
+---
+
+<sub>Third-party assets and applicable licences are documented in the `licenses/` directory.</sub>
