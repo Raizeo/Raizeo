@@ -1,4 +1,4 @@
-# Vaishnav Jadhav
+# Vaishnav J
 
 **Software Engineering Student · Full-Stack Development · Backend Systems**
 
